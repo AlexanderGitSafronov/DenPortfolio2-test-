@@ -1,0 +1,1335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Denys Lupol - 3D Artist Portfolio</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="shortcut icon" href="./images/logo.png" type="image/x-icon">
+</head>
+<body>
+    <!-- Page Transition Overlay -->
+    <div class="page-transition" id="pageTransition">
+        <div class="transition-logo"><img src="./images/logo.png" width="150px" alt=""></div>
+    </div>
+
+    <!-- Fullscreen Slider Overlay -->
+    <div class="fullscreen-slider-overlay" id="fullscreenSlider">
+        <div class="fullscreen-slider-container">
+            <button class="fullscreen-close" onclick="closeFullscreenSlider()">&times;</button>
+            
+            <div class="fullscreen-slider" id="fullscreenSliderContent">
+                <!-- Slides will be inserted here dynamically -->
+            </div>
+            
+            <button class="fullscreen-nav prev" onclick="moveFullscreenSlide(-1)">‹</button>
+            <button class="fullscreen-nav next" onclick="moveFullscreenSlide(1)">›</button>
+            
+            <div class="fullscreen-counter" id="fullscreenCounter">1 / 1</div>
+            
+            <div class="fullscreen-thumbnails" id="fullscreenThumbnails">
+                <!-- Thumbnails will be inserted here dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Page Container -->
+    <div class="page-container" id="pageContainer">
+        <!-- Header -->
+        <header class="header" id="header">
+            <div class="nav-container">
+                <a href="#" class="logo" data-page="home"><img src="/images/logo.png" width="50px" alt=""></a>
+                
+                <nav class="nav-menu">
+                    <li><a href="#" class="nav-link active" data-page="home">Home</a></li>
+                    <li>
+                        <a href="#" class="nav-link" data-page="levelart">Level Art</a>
+                        <div class="dropdown-menu">
+                            <a href="#" data-page="levelart-detail" data-section="part-5">New York Fall</a>
+                            <a href="#" data-page="levelart-detail" data-section="part-1">Dark Force | Part 1</a>
+                            <a href="#" data-page="levelart-detail" data-section="part-2">Dark Force | Part 2</a>
+                            <a href="#" data-page="levelart-detail" data-section="part-3">Dark Force | Part 3</a>
+                            <a href="#" data-page="levelart-detail" data-section="part-4">Dark Force | Part 4</a>
+                      
+                        </div>
+                    </li>
+                    <li><a href="#" class="nav-link" data-page="about">About</a></li>
+                </nav>
+
+                <div class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+
+            <div class="mobile-menu" id="mobileMenu">
+                <button class="mobile-menu-close" id="mobileMenuClose">&times;</button>
+                <ul>
+                    <li><a href="#" data-page="home">Home</a></li>
+                    <li><a href="#" data-page="levelart">Level Art</a></li>
+                    <li><a href="#" data-page="about">About</a></li>
+                </ul>
+            </div>
+        </header>
+
+        <!-- Main Content Container -->
+        <main id="mainContent">
+            <!-- HOME PAGE -->
+            <div class="page-content" id="homePage">
+                <!-- Hero Section -->
+                <section class="hero" id="home">
+                    <div class="hero-bg bg2" id="heroBg">
+                      
+                       <div  class="xz" style="position:relative;padding-top:56.25%;"><iframe
+                        id="video-cryostasis"
+                      
+                        class="environment-video active"
+                        src="https://www.youtube.com/embed/yERhseXWCYQ?autoplay=1&mute=1&controls=0&loop=1&playlist=yERhseXWCYQ&modestbranding=1&showinfo=0&rel=0&vq=hd720"
+                        title="YouTube video player"
+                        frameborder="0"
+                        allow="autoplay; encrypted-media"
+                        allowfullscreen>
+                      </iframe>
+                    
+
+                      <iframe
+                        id="video-pharaoh"
+                      
+                        class="environment-video"
+                        src="https://www.youtube.com/embed/8ctNSzSykGs?autoplay=1&mute=1&controls=0&loop=1&playlist=8ctNSzSykGs&modestbranding=1&showinfo=0&rel=0&vq=hd1080"
+                        title="YouTube video player"
+                        frameborder="0"
+                        allow="autoplay; encrypted-media"
+                        allowfullscreen>
+                      </iframe>
+                    
+                    </div>
+                  
+                    </div>
+                    
+                    <div class="hero-content">
+                        <h1>Welcome</h1>
+                        <p>Artwork by Denys Lupol.</p>
+                        <a href="#" class="demo-btn" data-page="levelart">Demo Reel</a>
+                    </div>
+
+                    <div class="environment-menu">
+                        <a href="#" class="env-item active" data-env="cryostasis">New York Fall</a>
+                        <a href="#" class="env-item" data-env="pharaoh">Dark Force | Part 1</a>
+                    </div>
+                </section>
+
+                <!-- About Section -->
+                <section class="about-section" id="aboutSection">
+                    <div class="about-container">
+                        <div class="logo-center"><img src="./images/logo.png" width="150px" alt=""></div>
+                        <div class="about-content">
+                            <h2>About</h2>
+                            <p>Dedicated level artist with a deep passion for game development and a commitment to creating immersive environments.</p>
+                            <p>Constantly striving to enhance my skills and knowledge, I am driven by a desire to push the boundaries of level design. Eager to contribute to innovative projects and make a lasting impact in the gaming industry.</p>
+                        </div>
+                    
+                       
+                    </div>
+                </section>
+
+                <!-- Contact Section -->
+                <section class="contact-section" id="contact">
+                    <div class="contact-container">
+                        <div class="contact-content">
+                            <h2>Let's Connect</h2>
+                            <p>For any questions and business inquires please reach out to my email.</p>
+                            <p><a href="mailto:1998lupol1998@gmail.com">1998lupol1998@gmail.com</a></p>
+                        </div>
+                        <div class="social-links">
+                            <a href="https://www.linkedin.com/in/denys-lupol-1323092a9/" target="_blank" class="social-link">
+                                <svg class="social-icon" viewBox="0 0 24 24">
+                                    <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                                </svg>
+                                <span>LinkedIn</span>
+                            </a>
+                            <a href="https://www.artstation.com/denyslupol1" target="_blank" class="social-link">
+                                <svg class="social-icon" viewBox="0 0 24 24">
+                                    <path d="M0 8v8c0 2.6 1.4 4 4 4h16c2.6 0 4-1.4 4-4V8c0-2.6-1.4-4-4-4H4C1.4 4 0 5.4 0 8zm3 0c0-.6.4-1 1-1h16c.6 0 1 .4 1 1v8c0 .6-.4 1-1 1H4c-.6 0-1-.4-1-1V8z"/>
+                                    <path d="M18 10L12 14L6 10v2l6 4l6-4v-2z"/>
+                                </svg>
+                                <span>Artstation</span>
+                            </a>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- LEVEL ART PAGE -->
+            <div class="page-content" id="levelartPage" style="display: none;">
+                <section class="portfolio-section">
+
+
+
+                     <!-- Part 5 -->
+                     <div class="portfolio-item levelart-part" id="part-5" data-section="part-5" onclick="showLevelArtDetail('part-5')">
+                        <video autoplay muted loop playsinline poster="./images/p5.2.jpg">
+                            <!-- <source src="./video/p4.mp4" type="video/mp4"> -->
+                            <img src="./images/p5.2.jpg" alt="Fallback Image">
+                        </video>
+                        
+                        <div class="portfolio-content">
+                            <h2>New York Fall</h2>
+                            <p>Click to view more details</p>
+                            <a href="#" class="view-project-btn" onclick="showLevelArtDetail('part-5')">View Project</a>
+                        </div>
+                    </div>
+
+
+
+                    <!-- Part 1 -->
+                    <div class="portfolio-item levelart-part" id="part-1" data-section="part-1" onclick="showLevelArtDetail('part-1')">
+                        <video autoplay muted loop playsinline poster="./images/p1.2.jpg">
+                            <!-- <source src="./video/p1.mp4" type="video/mp4"> -->
+                            <img src="./images/p1.2.jpg" alt="Fallback Image">
+                        </video>
+                        
+                        <div class="portfolio-content">
+                            <h2>Dark Force | Part 1</h2>
+                            <p>Click to view more details</p>
+                            <a href="#" class="view-project-btn" onclick="showLevelArtDetail('part-1')">View Project</a>
+                        </div>
+                    </div>
+
+                    <!-- Part 2 -->
+                    <div class="portfolio-item levelart-part" id="part-2" data-section="part-2" onclick="showLevelArtDetail('part-2')">
+                        <video autoplay muted loop playsinline poster="./images/p2.2.jpg">
+                            <!-- <source src="./video/p2.mp4" type="video/mp4"> -->
+                            <img src="./images/p2.2.jpg" alt="Fallback Image">
+                        </video>
+                        
+                        <div class="portfolio-content">
+                            <h2>Dark Force | Part 2</h2>
+                            <p>Click to view more details</p>
+                            <a href="#" class="view-project-btn" onclick="showLevelArtDetail('part-2')">View Project</a>
+                        </div>
+                    </div>
+
+                    <!-- Part 3 -->
+                    <div class="portfolio-item levelart-part" id="part-3" data-section="part-3" onclick="showLevelArtDetail('part-3')">
+                        <video autoplay muted loop playsinline poster="./images/p3.2.jpg">
+                            <!-- <source src="./video/p3.mp4" type="video/mp4"> -->
+                            <img src="./images/p3.2.jpg" alt="Fallback Image">
+                        </video>
+                        
+                        <div class="portfolio-content">
+                            <h2>Dark Force | Part 3</h2>
+                            <p>Click to view more details</p>
+                            <a href="#" class="view-project-btn" onclick="showLevelArtDetail('part-3')">View Project</a>
+                        </div>
+                    </div>
+
+                    <!-- Part 4 -->
+                    <div class="portfolio-item levelart-part" id="part-4" data-section="part-4" onclick="showLevelArtDetail('part-4')">
+                        <video autoplay muted loop playsinline poster="./images/p4.2.jpg">
+                            <!-- <source src="./video/p4.mp4" type="video/mp4"> -->
+                            <img src="./images/p4.2.jpg" alt="Fallback Image">
+                        </video>
+                        
+                        <div class="portfolio-content">
+                            <h2>Dark Force | Part 4</h2>
+                            <p>Click to view more details</p>
+                            <a href="#" class="view-project-btn" onclick="showLevelArtDetail('part-4')">View Project</a>
+                        </div>
+                    </div>
+
+                   
+                </section>
+
+                <!-- Contact Section for Level Art Page -->
+                <section class="contact-section">
+                    <div class="contact-container">
+                        <div class="contact-content">
+                            <h2>Let's Connect</h2>
+                            <p>For any questions and business inquires please reach out to my email.</p>
+                            <p><a href="mailto:1998lupol1998@gmail.com">1998lupol1998@gmail.com</a></p>
+                        </div>
+                        <div class="social-links">
+                            <a href="https://www.linkedin.com/in/denys-lupol-1323092a9/" target="_blank" class="social-link">
+                                <svg class="social-icon" viewBox="0 0 24 24">
+                                    <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                                </svg>
+                                <span>LinkedIn</span>
+                            </a>
+                            <a href="https://www.artstation.com/denyslupol1" target="_blank" class="social-link">
+                                <svg class="social-icon" viewBox="0 0 24 24">
+                                    <path d="M0 8v8c0 2.6 1.4 4 4 4h16c2.6 0 4-1.4 4-4V8c0-2.6-1.4-4-4-4H4C1.4 4 0 5.4 0 8zm3 0c0-.6.4-1 1-1h16c.6 0 1 .4 1 1v8c0 .6-.4 1-1 1H4c-.6 0-1-.4-1-1V8z"/>
+                                    <path d="M18 10L12 14L6 10v2l6 4l6-4v-2z"/>
+                                </svg>
+                                <span>Artstation</span>
+                            </a>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- LEVEL ART DETAIL PAGES -->
+            <div class="page-content" id="levelart-detailPage" style="display: none;">
+                <!-- Part 1 Detail -->
+                <div class="level-art-detail" id="part-1-detail" style="display: none;">
+                    <button class="back-button" onclick="showPage('levelart')">← Back to Level Art</button>
+                    
+                    <div class="detail-container">
+                        <div class="detail-header">
+                            <h1>Dark Force | Part 1 of the Game Inspired by The Witcher</h1>
+                            <p>I am honored to present the first part of my game environment, which I've been working on. This level was inspired by The Witcher game series. The project was created in Unreal Engine 5 using Quixel Megascans and some asset packs from the Unreal Marketplace. I designed the level, filled it with game assets, and set up the lighting. My goal was to create a stunningly beautiful world that I would love to play in myself and to get as close as possible to the atmosphere of the game I mentioned earlier.</p>
+                        </div>
+
+                        <div class="content-blocks">
+                      
+
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-1', 0)">
+                                    <div class="youtube-container">
+                                        <iframe
+                                       
+                                           
+                                       
+                                            src="https://www.youtube.com/embed/8ctNSzSykGs?autoplay=1&mute=1&controls=0&loop=1&playlist=8ctNSzSykGs&modestbranding=1&showinfo=0&rel=0&vq=hd1080"
+                                            title="YouTube video player"
+                                            frameborder="0"
+                                            allow="autoplay; encrypted-media"
+                                            allowfullscreen>
+                                        </iframe>
+                                    </div>
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div>
+
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-1', 1)">
+                                    <img src="./images/p1.1.jpg" alt="Level Design Process" />
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div>
+
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-1', 2)">
+                                    <img src="./images/p1.2.jpg" alt="Level Design Process" />
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div>
+
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-1', 3)">
+                                    <img src="./images/p1.3.jpg" alt="Level Design Process" />
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div>
+
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-1', 4)">
+                                    <img src="./images/p1.4.jpg" alt="Level Design Process" />
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div>
+
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-1', 5)">
+                                    <img src="./images/p1.5.jpg" alt="Level Design Process" />
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div>
+
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-1', 6)">
+                                    <img src="./images/p1.6.jpg" alt="Level Design Process" />
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div>
+
+                            <!-- <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-1', 7)">
+                                    <img src="./images/p1.7.jpg" alt="Level Design Process" />
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div> -->
+
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-1', 8)">
+                                    <img src="./images/p1.8.jpg" alt="Level Design Process" />
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div>
+
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-1', 9)">
+                                    <img src="./images/p1.9.jpg" alt="Level Design Process" />
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div>
+
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-1', 10)">
+                                    <img src="./images/p1.10.jpg" alt="Level Design Process" />
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div>
+
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-1', 11)">
+                                    <img src="./images/p1.11.jpg" alt="Level Design Process" />
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div>
+
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-1', 12)">
+                                    <img src="./images/p1.12.jpg" alt="Level Design Process" />
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div>
+
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-1', 13)">
+                                    <img src="./images/p1.13.jpg" alt="Level Design Process" />
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div>
+
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-1', 14)">
+                                    <img src="./images/p1.14.jpg" alt="Level Design Process" />
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div>
+
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-1', 15)">
+                                    <img src="./images/p1.15.JPG" alt="Level Design Process" />
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="gallery-section">
+                            <div class="gallery-header">
+                                <h2>Project Gallery</h2>
+                                <p>Click on any image to view in fullscreen</p>
+                            </div>
+
+                            <div class="gallery-grid">
+                                <div class="gallery-item" onclick="openFullscreenSlider('part-1', 0)">
+                                    <!-- <video autoplay muted loop playsinline>
+                                        <source src="./video/p1.mp4" type="video/mp4">
+                                    </video> -->
+                                    <iframe
+                                    width="100%"
+                                    height="100%"
+                                
+                                  
+                                    loading="lazy"
+                                    src="https://www.youtube.com/embed/8ctNSzSykGs?autoplay=1&mute=1&controls=0&loop=1&playlist=8ctNSzSykGs&modestbranding=1&showinfo=0&rel=0&vq=hd1080"
+                                    title="YouTube video player"
+                                    frameborder="0"
+                                    allow="autoplay; encrypted-media"
+                                    allowfullscreen>
+                                </iframe>
+                                    <div class="expand-icon">⛶</div>
+                                    <div class="gallery-item-overlay">
+                                        <h3>Open video</h3>
+                                        <p>Click on the block to see more</p>
+                                    </div>
+                                </div>
+
+                                <div class="gallery-item" onclick="openFullscreenSlider('part-1', 1)">
+                                    <img src="./images/p1.1.jpg" alt="Environment View 1" />
+                                    <div class="expand-icon">⛶</div>
+                                    <div class="gallery-item-overlay">
+                                        <h3>Open screenshot</h3>
+                                        <p>Click on the block to see more</p>
+                                    </div>
+                                </div>
+
+                                <div class="gallery-item" onclick="openFullscreenSlider('part-1', 2)">
+                                    <img src="./images/p1.2.jpg" alt="Environment View 2" />
+                                    <div class="expand-icon">⛶</div>
+                                    <div class="gallery-item-overlay">
+                                        <h3>Open screenshot</h3>
+                                        <p>Click on the block to see more</p>
+                                    </div>
+                                </div>
+
+                                <div class="gallery-item" onclick="openFullscreenSlider('part-1', 3)">
+                                    <img src="./images/p1.3.jpg" alt="Environment View 3" />
+                                    <div class="expand-icon">⛶</div>
+                                    <div class="gallery-item-overlay">
+                                        <h3>Open screenshot</h3>
+                                        <p>Click on the block to see more</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Section for Part 1 Detail -->
+                    <section class="contact-section">
+                        <div class="contact-container">
+                            <div class="contact-content">
+                                <h2>Let's Connect</h2>
+                                <p>For any questions and business inquires please reach out to my email.</p>
+                                <p><a href="mailto:1998lupol1998@gmail.com">1998lupol1998@gmail.com</a></p>
+                            </div>
+                            <div class="social-links">
+                                <a href="https://www.linkedin.com/in/denys-lupol-1323092a9/" target="_blank" class="social-link">
+                                    <svg class="social-icon" viewBox="0 0 24 24">
+                                        <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                                    </svg>
+                                    <span>LinkedIn</span>
+                                </a>
+                                <a href="https://www.artstation.com/denyslupol1" target="_blank" class="social-link">
+                                    <svg class="social-icon" viewBox="0 0 24 24">
+                                        <path d="M0 8v8c0 2.6 1.4 4 4 4h16c2.6 0 4-1.4 4-4V8c0-2.6-1.4-4-4-4H4C1.4 4 0 5.4 0 8zm3 0c0-.6.4-1 1-1h16c.6 0 1 .4 1 1v8c0 .6-.4 1-1 1H4c-.6 0-1-.4-1-1V8z"/>
+                                        <path d="M18 10L12 14L6 10v2l6 4l6-4v-2z"/>
+                                    </svg>
+                                    <span>Artstation</span>
+                                </a>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+
+                <!-- Part 2 Detail -->
+                <div class="level-art-detail" id="part-2-detail" style="display: none;">
+                    <button class="back-button" onclick="showPage('levelart')">← Back to Level Art</button>
+                    
+                    <div class="detail-container">
+                        <div class="detail-header">
+                            <h1>Dark Force | Part 2 of the Game Inspired by The Witcher</h1>
+                            <p>This is the second part of my game, created using Unreal Engine. My task was to create a unique environment that combines rocky mountains, a beautiful lakeside pier, and a breathtaking view. I aimed to fully capture and convey this immersive atmosphere to you. You can also check out the process of creating this level in the video below.</p>
+                        </div>
+
+                        <div class="content-blocks">
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-2', 0)">
+                                    <div class="youtube-container">
+                                        <iframe
+                                      
+                                       
+                                        loading="lazy"
+                                        src="https://www.youtube.com/embed/85UCYWXrPNo?si=Hnt2Wfky_58CTyNj&autoplay=1&mute=1&controls=0&loop=1&playlist=85UCYWXrPNo&modestbranding=1&showinfo=0&rel=0&vq=hd720&hd=1&quality=hd720"
+                                        title="YouTube video player"
+                                        frameborder="0"
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                        referrerpolicy="strict-origin-when-cross-origin"
+                                        allowfullscreen>
+                                    </iframe>
+                                    </div>
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div>
+
+                            
+                   
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-2', 1)">
+                                    <img src="./images/p2.2.jpg" alt="Puzzle Mechanics" />
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div>
+
+
+                       
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-2', 2)">
+                                    <video autoplay muted loop playsinline>
+                                        <source src="./video/p2.3.mp4" type="video/mp4">
+                                    </video>
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div>
+
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-2', 3)">
+                                    <img src="./images/p2.4.jpg" alt="Puzzle Mechanics" />
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div>
+
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-2', 4)">
+                                    <img src="./images/p2.5.jpg" alt="Puzzle Mechanics" />
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div>
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-2', 5)">
+                                    <img src="./images/p2.6.jpg" alt="Puzzle Mechanics" />
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div>
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-2', 6)">
+                                    <img src="./images/p2.7.jpg" alt="Puzzle Mechanics" />
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div>
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-2', 7)">
+                                    <img src="./images/p2.8.jpg" alt="Puzzle Mechanics" />
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div>
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-2', 8)">
+                                    <img src="./images/p2.9.jpg" alt="Puzzle Mechanics" />
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div>
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-2', 9)">
+                                    <img src="./images/p2.10.jpg" alt="Puzzle Mechanics" />
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div>
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-2', 10)">
+                                    <img src="./images/p2.11.jpg" alt="Puzzle Mechanics" />
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div>
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-2', 11)">
+                                    <img src="./images/p2.12.JPG" alt="Puzzle Mechanics" />
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div>
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-2', 12)">
+                                    <img src="./images/p2.13.jpg" alt="Puzzle Mechanics" />
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="gallery-section">
+                            <div class="gallery-header">
+                                <h2>Project Gallery</h2>
+                                <p>Click on any image to view in fullscreen</p>
+                            </div>
+
+                            <div class="gallery-grid">
+                                <div class="gallery-item" onclick="openFullscreenSlider('part-2', 0)">
+                                    <iframe
+                                    width="100%"
+                                    height="100%"
+                            
+                                   
+                                    loading="lazy"
+                                    src="https://www.youtube.com/embed/85UCYWXrPNo?si=Hnt2Wfky_58CTyNj&autoplay=1&mute=1&controls=0&loop=1&playlist=85UCYWXrPNo&modestbranding=1&showinfo=0&rel=0&vq=hd720&hd=1&quality=hd720"
+                                    title="YouTube video player"
+                                    frameborder="0"
+                                    allow="autoplay; encrypted-media"
+                                    allowfullscreen>
+                                </iframe>
+                                    <div class="expand-icon">⛶</div>
+                                    <div class="gallery-item-overlay">
+                                        <h3>Open video</h3>
+                                        <p>Click on the block to see more</p>
+                                    </div>
+                                </div>
+
+                                <div class="gallery-item" onclick="openFullscreenSlider('part-2', 1)">
+                                    <img src="./images/p2.2.jpg" alt="Temple Interior" />
+                                    <div class="expand-icon">⛶</div>
+                                    <div class="gallery-item-overlay">
+                                        <h3>Open screenshot</h3>
+                                        <p>Click on the block to see more</p>
+                                    </div>
+                                </div>
+
+                                <div class="gallery-item" onclick="openFullscreenSlider('part-2', 2)">
+                                    <img src="./images/p2.4.jpg" alt="Temple Interior" />
+                                    <div class="expand-icon">⛶</div>
+                                    <div class="gallery-item-overlay">
+                                        <h3>Open screenshot</h3>
+                                        <p>Click on the block to see more</p>
+                                    </div>
+                                </div>
+                                <div class="gallery-item" onclick="openFullscreenSlider('part-2', 3)">
+                                    <img src="./images/p2.5.jpg" alt="Temple Interior" />
+                                    <div class="expand-icon">⛶</div>
+                                    <div class="gallery-item-overlay">
+                                        <h3>Open screenshot</h3>
+                                        <p>Click on the block to see more</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Section for Part 2 Detail -->
+                    <section class="contact-section">
+                        <div class="contact-container">
+                            <div class="contact-content">
+                                <h2>Let's Connect</h2>
+                                <p>For any questions and business inquires please reach out to my email.</p>
+                                <p><a href="mailto:1998lupol1998@gmail.com">1998lupol1998@gmail.com</a></p>
+                            </div>
+                            <div class="social-links">
+                                <a href="https://www.linkedin.com/in/denys-lupol-1323092a9/" target="_blank" class="social-link">
+                                    <svg class="social-icon" viewBox="0 0 24 24">
+                                        <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                                    </svg>
+                                    <span>LinkedIn</span>
+                                </a>
+                                <a href="https://www.artstation.com/denyslupol1" target="_blank" class="social-link">
+                                    <svg class="social-icon" viewBox="0 0 24 24">
+                                        <path d="M0 8v8c0 2.6 1.4 4 4 4h16c2.6 0 4-1.4 4-4V8c0-2.6-1.4-4-4-4H4C1.4 4 0 5.4 0 8zm3 0c0-.6.4-1 1-1h16c.6 0 1 .4 1 1v8c0 .6-.4 1-1 1H4c-.6 0-1-.4-1-1V8z"/>
+                                        <path d="M18 10L12 14L6 10v2l6 4l6-4v-2z"/>
+                                    </svg>
+                                    <span>Artstation</span>
+                                </a>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+
+                <!-- Part 3 Detail -->
+                <div class="level-art-detail" id="part-3-detail" style="display: none;">
+                    <button class="back-button" onclick="showPage('levelart')">← Back to Level Art</button>
+                    
+                    <div class="detail-container">
+                        <div class="detail-header">
+                            <h1>Dark Force | Part 3 of the Game Inspired by The Witcher</h1>
+                            <p>I'm excited to share the first images from my new project, which immerses us in the atmosphere of a village inspired by "The Witcher" style. Every corner has been meticulously crafted to convey the feeling of medieval life, infused with the spirit of adventure and magic.</p>
+                        </div>
+
+                        <div class="content-blocks">
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-3', 0)">
+                                    <div class="youtube-container">
+                                        <iframe
+                                      
+                                        loading="lazy"
+                                        src="https://www.youtube.com/embed/zQDI1ujNDGM?autoplay=1&mute=1&controls=0&loop=1&playlist=zQDI1ujNDGM&modestbranding=1&showinfo=0&rel=0&vq=hd720"
+                                        title="YouTube video player"
+                                        frameborder="0"
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                        referrerpolicy="strict-origin-when-cross-origin"
+                                        allowfullscreen>
+                                      </iframe>
+                                    </div>
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div>
+
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-3', 1)">
+                                    <img src="./images/p3.2.jpg" alt="Technical Systems" />
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div>
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-3', 2)">
+                                    <img src="./images/p3.4.jpg" alt="Technical Systems" />
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div>
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-3', 3)">
+                                    <img src="./images/p3.5.jpg" alt="Technical Systems" />
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div>
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-3', 4)">
+                                    <img src="./images/p3.6.JPG" alt="Technical Systems" />
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div>
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-3', 5)">
+                                    <img src="./images/p3.7.jpg" alt="Technical Systems" />
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div>
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-3', 6)">
+                                    <img src="./images/p3.8.jpg" alt="Technical Systems" />
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div>
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-3', 7)">
+                                    <img src="./images/p3.9.jpg" alt="Technical Systems" />
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div>
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-3', 8)">
+                                    <img src="./images/p3.10.jpg" alt="Technical Systems" />
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div>
+                            <div class="block-media" onclick="openFullscreenSlider('part-3', 9)">
+                                <video autoplay muted loop playsinline>
+                                    <source src="./video/p3.11.mp4" type="video/mp4">
+                                </video>
+                                <div class="expand-icon">⛶</div>
+                            </div>
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-3', 10)">
+                                    <img src="./images/p3.12.jpg" alt="Technical Systems" />
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div>
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-3', 11)">
+                                    <img src="./images/p3.13.jpg" alt="Technical Systems" />
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div>
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-3', 12)">
+                                    <img src="./images/p3.14.jpg" alt="Technical Systems" />
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div>
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-3', 13)">
+                                    <img src="./images/p3.15.jpg" alt="Technical Systems" />
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="gallery-section">
+                            <div class="gallery-header">
+                                <h2>Project Gallery</h2>
+                                <p>Click on any image to view in fullscreen</p>
+                            </div>
+
+                            <div class="gallery-grid">
+                                <div class="gallery-item" onclick="openFullscreenSlider('part-3', 0)">
+                                    <iframe
+                                    width="100%"
+                                    height="100%"
+                                 
+                                    loading="lazy"
+                                    src="https://www.youtube.com/embed/zQDI1ujNDGM?autoplay=1&mute=1&controls=0&loop=1&playlist=zQDI1ujNDGM&modestbranding=1&showinfo=0&rel=0&vq=hd720"
+                                    title="YouTube video player"
+                                    frameborder="0"
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                    referrerpolicy="strict-origin-when-cross-origin"
+                                    allowfullscreen>
+                                  </iframe>
+                                    <div class="expand-icon">⛶</div>
+                                    <div class="gallery-item-overlay">
+                                        <h3>Open video</h3>
+                                        <p>Click on the block to see more</p>
+                                    </div>
+                                </div>
+
+                                <div class="gallery-item" onclick="openFullscreenSlider('part-3', 1)">
+                                    <img src="./images/p3.2.jpg" alt="Main Laboratory" />
+                                    <div class="expand-icon">⛶</div>
+                                    <div class="gallery-item-overlay">
+                                        <h3>Open screenshot</h3>
+                                        <p>Click on the block to see more</p>
+                                    </div>
+                                </div>
+
+                                <div class="gallery-item" onclick="openFullscreenSlider('part-3', 2)">
+                                    <img src="./images/p3.4.jpg" alt="Emergency Systems" />
+                                    <div class="expand-icon">⛶</div>
+                                    <div class="gallery-item-overlay">
+                                        <h3>Open screenshot</h3>
+                                        <p>Click on the block to see more</p>
+                                    </div>
+                                </div>
+                                <div class="gallery-item" onclick="openFullscreenSlider('part-3', 2)">
+                                    <img src="./images/p3.5.jpg" alt="Emergency Systems" />
+                                    <div class="expand-icon">⛶</div>
+                                    <div class="gallery-item-overlay">
+                                        <h3>Open screenshot</h3>
+                                        <p>Click on the block to see more</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Section for Part 3 Detail -->
+                    <section class="contact-section">
+                        <div class="contact-container">
+                            <div class="contact-content">
+                                <h2>Let's Connect</h2>
+                                <p>For any questions and business inquires please reach out to my email.</p>
+                                <p><a href="mailto:1998lupol1998@gmail.com">1998lupol1998@gmail.com</a></p>
+                            </div>
+                            <div class="social-links">
+                                <a href="https://www.linkedin.com/in/denys-lupol-1323092a9/" target="_blank" class="social-link">
+                                    <svg class="social-icon" viewBox="0 0 24 24">
+                                        <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                                    </svg>
+                                    <span>LinkedIn</span>
+                                </a>
+                                <a href="https://www.artstation.com/denyslupol1" target="_blank" class="social-link">
+                                    <svg class="social-icon" viewBox="0 0 24 24">
+                                        <path d="M0 8v8c0 2.6 1.4 4 4 4h16c2.6 0 4-1.4 4-4V8c0-2.6-1.4-4-4-4H4C1.4 4 0 5.4 0 8zm3 0c0-.6.4-1 1-1h16c.6 0 1 .4 1 1v8c0 .6-.4 1-1 1H4c-.6 0-1-.4-1-1V8z"/>
+                                        <path d="M18 10L12 14L6 10v2l6 4l6-4v-2z"/>
+                                    </svg>
+                                    <span>Artstation</span>
+                                </a>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+
+                <!-- Part 4 Detail -->
+                <div class="level-art-detail" id="part-4-detail" style="display: none;">
+                    <button class="back-button" onclick="showPage('levelart')">← Back to Level Art</button>
+                    
+                    <div class="detail-container">
+                        <div class="detail-header">
+                            <h1>Dark Force | Part 4 of the Game Inspired by The Witcher</h1>
+                            <p>I'm excited to share a location I created, inspired by the world of The Witcher. This project was brought to life in Unreal Engine 5 using Quixel Megascans and various asset packs from the Unreal Marketplace.</p>
+                        </div>
+
+                        <div class="content-blocks">
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-4', 0)">
+                                    <div class="youtube-container">
+                                        <iframe
+                                     
+                                        loading="lazy"
+                                        src="https://www.youtube.com/embed/1weqqEqHhl0?autoplay=1&mute=1&controls=0&loop=1&playlist=1weqqEqHhl0&modestbranding=1&showinfo=0&rel=0&vq=hd720"
+                                        title="YouTube video player"
+                                        frameborder="0"
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                        referrerpolicy="strict-origin-when-cross-origin"
+                                        allowfullscreen>
+                                      </iframe>
+                                    </div>
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div>
+
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-4', 1)">
+                                    <img src="./images/p4.1.jpg" alt="Dark Fantasy Environment" />
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div>
+
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-4', 2)">
+                                    <img src="./images/p4.2.jpg" alt="Medieval Architecture" />
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div>
+                            <div class="block-media" onclick="openFullscreenSlider('part-4', 3)">
+                                <video autoplay muted loop playsinline>
+                                    <source src="./video/p4.5.mp4" type="video/mp4">
+                                </video>
+                                <div class="expand-icon">⛶</div>
+                            </div>
+
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-4', 4)">
+                                    <img src="./images/p4.4.jpg" alt="Nature Reclamation" />
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                             
+                            </div>
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-4', 5)">
+                                    <img src="./images/p4.6.jpg" alt="Nature Reclamation" />
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div>
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-4', 6)">
+                                    <img src="./images/p4.7.jpg" alt="Nature Reclamation" />
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div>
+                            <div class="block-media" onclick="openFullscreenSlider('part-4', 7)">
+                                <video autoplay muted loop playsinline>
+                                    <source src="./video/p4.8.mp4" type="video/mp4">
+                                </video>
+                                <div class="expand-icon">⛶</div>
+                            </div>
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-4', 8)">
+                                    <img src="./images/p4.9.jpg" alt="Nature Reclamation" />
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div>
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-4', 9)">
+                                    <img src="./images/p4.10.jpg" alt="Nature Reclamation" />
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div>
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-4', 10)">
+                                    <img src="./images/p4.11.png" alt="Nature Reclamation" />
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div>
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-4', 11)">
+                                    <img src="./images/p4.12.jpg" alt="Nature Reclamation" />
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="gallery-section">
+                            <div class="gallery-header">
+                                <h2>Project Gallery</h2>
+                                <p>Click on any image to view in fullscreen</p>
+                            </div>
+
+                            <div class="gallery-grid">
+                                <div class="gallery-item" onclick="openFullscreenSlider('part-4', 0)">
+                                    <iframe
+                                    width="100%"
+                                    height="100%"
+                                  
+                                    loading="lazy"
+                                    src="https://www.youtube.com/embed/1weqqEqHhl0?autoplay=1&mute=1&controls=0&loop=1&playlist=1weqqEqHhl0&modestbranding=1&showinfo=0&rel=0&vq=hd720"
+                                    title="YouTube video player"
+                                    frameborder="0"
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                    referrerpolicy="strict-origin-when-cross-origin"
+                                    allowfullscreen>
+                                  </iframe>
+                                    <div class="expand-icon">⛶</div>
+                                    <div class="gallery-item-overlay">
+                                        <h3>Open video</h3>
+                                        <p>Click on the block to see more</p>
+                                    </div>
+                                </div>
+
+                                <div class="gallery-item" onclick="openFullscreenSlider('part-4', 1)">
+                                    <img src="./images/p4.1.jpg" alt="Ruined City" />
+                                    <div class="expand-icon">⛶</div>
+                                    <div class="gallery-item-overlay">
+                                        <h3>Open screenshot</h3>
+                                        <p>Click on the block to see more</p>
+                                    </div>
+                                </div>
+
+                                <div class="gallery-item" onclick="openFullscreenSlider('part-4', 2)">
+                                    <img src="./images/p4.2.jpg" alt="Hope Returns" />
+                                    <div class="expand-icon">⛶</div>
+                                    <div class="gallery-item-overlay">
+                                        <h3>Open screenshot</h3>
+                                        <p>Click on the block to see more</p>
+                                    </div>
+                                </div>
+                                <div class="gallery-item" onclick="openFullscreenSlider('part-4', 3)">
+                                    <img src="./images/p4.4.jpg" alt="Hope Returns" />
+                                    <div class="expand-icon">⛶</div>
+                                    <div class="gallery-item-overlay">
+                                        <h3>Open screenshot</h3>
+                                        <p>Click on the block to see more</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Section for Part 4 Detail -->
+                    <section class="contact-section">
+                        <div class="contact-container">
+                            <div class="contact-content">
+                                <h2>Let's Connect</h2>
+                                <p>For any questions and business inquires please reach out to my email.</p>
+                                <p><a href="mailto:1998lupol1998@gmail.com">1998lupol1998@gmail.com</a></p>
+                            </div>
+                            <div class="social-links">
+                                <a href="https://www.linkedin.com/in/denys-lupol-1323092a9/" target="_blank" class="social-link">
+                                    <svg class="social-icon" viewBox="0 0 24 24">
+                                        <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                                    </svg>
+                                    <span>LinkedIn</span>
+                                </a>
+                                <a href="https://www.artstation.com/denyslupol1" target="_blank" class="social-link">
+                                    <svg class="social-icon" viewBox="0 0 24 24">
+                                        <path d="M0 8v8c0 2.6 1.4 4 4 4h16c2.6 0 4-1.4 4-4V8c0-2.6-1.4-4-4-4H4C1.4 4 0 5.4 0 8zm3 0c0-.6.4-1 1-1h16c.6 0 1 .4 1 1v8c0 .6-.4 1-1 1H4c-.6 0-1-.4-1-1V8z"/>
+                                        <path d="M18 10L12 14L6 10v2l6 4l6-4v-2z"/>
+                                    </svg>
+                                    <span>Artstation</span>
+                                </a>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+                
+                  <!-- Part 5 Detail -->
+                  <div class="level-art-detail" id="part-5-detail" style="display: none;">
+                    <button class="back-button" onclick="showPage('levelart')">← Back to Level Art</button>
+                    
+                    <div class="detail-container">
+                        <div class="detail-header">
+                            <h1>New York Fall</h1>
+                            <p>I’m excited to share my latest environment: a rainy alley in New York City in autumn, created in Unreal Engine 5.
+                                This scene was created to capture the moody, cinematic feel of a quiet New York City alley just after it rains. I took inspiration from real-life city references and focused on storytelling through lighting, materials, and small environmental details.
+                                The location features several explorable interiors, including a garage, laundromat, and service station. You’ll also see non-interactive cafes on the street corner that complement the worldbuilding. Every element, from trash cans and overgrown plants to neon signs and wet sidewalk, was placed to bring the city to life and enhance the sense of immersion.
+                                I used Quixel Megascans, custom assets, and Marketplace kits, as well as Lumen and Nanite lighting for high fidelity and performance.
+                                Feel free to take a look and let me know what you think!</p>
+                        </div>
+
+                        <div class="content-blocks">
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-5', 0)">
+                                    <div class="youtube-container">
+                                        <iframe
+                                     
+                                        loading="lazy"
+                                        src="https://www.youtube.com/embed/yERhseXWCYQ?autoplay=1&mute=1&controls=0&loop=1&playlist=yERhseXWCYQ&modestbranding=1&showinfo=0&rel=0&vq=hd720"
+                                        title="YouTube video player"
+                                        frameborder="0"
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                        referrerpolicy="strict-origin-when-cross-origin"
+                                        allowfullscreen>
+                                      </iframe>
+                                    </div>
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div>
+
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-5', 1)">
+                                    <img src="./images/p5.1.jpg" alt="Dark Fantasy Environment" />
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div>
+
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-5', 2)">
+                                    <img src="./images/p5.2.jpg" alt="Medieval Architecture" />
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div>
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-5', 3)">
+                                    <img src="./images/p5.3.jpg" alt="Medieval Architecture" />
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div>
+                         
+
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-5', 4)">
+                                    <img src="./images/p5.4.jpg" alt="Nature Reclamation" />
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                             
+                            </div>
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-5', 5)">
+                                    <img src="./images/p5.5.jpg" alt="Nature Reclamation" />
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                             
+                            </div>
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-5', 6)">
+                                    <img src="./images/p5.6.jpg" alt="Nature Reclamation" />
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div>
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-5', 7)">
+                                    <img src="./images/p5.7.jpg" alt="Nature Reclamation" />
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div>
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-5', 8)">
+                                    <img src="./images/p5.8.jpg" alt="Nature Reclamation" />
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div>
+                           
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-5', 9)">
+                                    <div class="youtube-container">
+                                        <iframe
+                                    
+                                        loading="lazy"
+                                        src="https://www.youtube.com/embed/DO3yEUZ-0u4?autoplay=1&mute=1&controls=0&loop=1&playlist=DO3yEUZ-0u4&modestbranding=1&showinfo=0&rel=0&vq=hd720"
+                                        title="YouTube video player"
+                                        frameborder="0"
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                        referrerpolicy="strict-origin-when-cross-origin"
+                                        allowfullscreen>
+                                      </iframe>
+                                    </div>
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div>
+                            <div class="content-block">
+                                <div class="block-media" onclick="openFullscreenSlider('part-5', 10)">
+                                    <img src="./images/p5.9.jpg" alt="Nature Reclamation" />
+                                    <div class="expand-icon">⛶</div>
+                                </div>
+                            </div>
+                          
+                        </div>
+
+                        <div class="gallery-section">
+                            <div class="gallery-header">
+                                <h2>Project Gallery</h2>
+                                <p>Click on any image to view in fullscreen</p>
+                            </div>
+
+                            <div class="gallery-grid">
+                                <div class="gallery-item" onclick="openFullscreenSlider('part-5', 0)">
+                                    <iframe
+                                    width="100%"
+                                    height="100%"
+                                   
+                                    loading="lazy"
+                                    src="https://www.youtube.com/embed/yERhseXWCYQ?autoplay=1&mute=1&controls=0&loop=1&playlist=yERhseXWCYQ&modestbranding=1&showinfo=0&rel=0&vq=hd720"
+                                    title="YouTube video player"
+                                    frameborder="0"
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                    referrerpolicy="strict-origin-when-cross-origin"
+                                    allowfullscreen>
+                                  </iframe>
+                                    <div class="expand-icon">⛶</div>
+                                    <div class="gallery-item-overlay">
+                                        <h3>Open video</h3>
+                                        <p>Click on the block to see more</p>
+                                    </div>
+                                </div>
+
+                                <div class="gallery-item" onclick="openFullscreenSlider('part-5', 1)">
+                                    <img src="./images/p5.1.jpg" alt="Ruined City" />
+                                    <div class="expand-icon">⛶</div>
+                                    <div class="gallery-item-overlay">
+                                        <h3>Open screenshot</h3>
+                                        <p>Click on the block to see more</p>
+                                    </div>
+                                </div>
+
+                                <div class="gallery-item" onclick="openFullscreenSlider('part-5', 2)">
+                                    <img src="./images/p5.2.jpg" alt="Hope Returns" />
+                                    <div class="expand-icon">⛶</div>
+                                    <div class="gallery-item-overlay">
+                                        <h3>Open screenshot</h3>
+                                        <p>Click on the block to see more</p>
+                                    </div>
+                                </div>
+                                <div class="gallery-item" onclick="openFullscreenSlider('part-5', 3)">
+                                    <img src="./images/p5.3.jpg" alt="Hope Returns" />
+                                    <div class="expand-icon">⛶</div>
+                                    <div class="gallery-item-overlay">
+                                        <h3>Open screenshot</h3>
+                                        <p>Click on the block to see more</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Section for Part 4 Detail -->
+                    <section class="contact-section">
+                        <div class="contact-container">
+                            <div class="contact-content">
+                                <h2>Let's Connect</h2>
+                                <p>For any questions and business inquires please reach out to my email.</p>
+                                <p><a href="mailto:1998lupol1998@gmail.com">1998lupol1998@gmail.com</a></p>
+                            </div>
+                            <div class="social-links">
+                                <a href="https://www.linkedin.com/in/denys-lupol-1323092a9/" target="_blank" class="social-link">
+                                    <svg class="social-icon" viewBox="0 0 24 24">
+                                        <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                                    </svg>
+                                    <span>LinkedIn</span>
+                                </a>
+                                <a href="https://www.artstation.com/denyslupol1" target="_blank" class="social-link">
+                                    <svg class="social-icon" viewBox="0 0 24 24">
+                                        <path d="M0 8v8c0 2.6 1.4 4 4 4h16c2.6 0 4-1.4 4-4V8c0-2.6-1.4-4-4-4H4C1.4 4 0 5.4 0 8zm3 0c0-.6.4-1 1-1h16c.6 0 1 .4 1 1v8c0 .6-.4 1-1 1H4c-.6 0-1-.4-1-1V8z"/>
+                                        <path d="M18 10L12 14L6 10v2l6 4l6-4v-2z"/>
+                                    </svg>
+                                    <span>Artstation</span>
+                                </a>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+            </div>
+
+            <!-- ABOUT PAGE -->
+            <div class="page-content" id="aboutPage" style="display: none;">
+                <section class="about-page">
+                    <div class="about-page-content">
+                        <div class="">
+                           <div class="abaut__wrapper">
+                                <img src="./images/den.png"  alt="">
+                                <p>I'm a Level & Environment Artist with a passion for building believable, story-driven worlds in Unreal Engine 5.  I focus on creating optimized and immersive environments that balance gameplay clarity with rich visual atmosphere. My expertise covers lighting, composition, world-building, and performance optimization across full production pipelines.  I enjoy pushing every scene to a polished, shippable state—whether it's a gameplay space or a cinematic moment. I'm based in Los Angeles and always open to exciting opportunities where creative vision and technical precision are valued. Whether working independently or in a team, I'm focused on delivering high-quality environments that elevate the overall experience.</p>
+                           </div>
+                        </div>
+                        
+                        <div class="skills-section">
+                            <div class="skill">
+                                <div class="left">
+                                    <h2 class="skh2">Software</h2>
+                                    <p>Autodesk Maya <br>
+                                        Unreal Engine <br>
+                                        Substance Painter <br>
+                                        Zbrush <br>
+                                        Rizom UV <br>
+                                        Marmoset Toolbag <br>
+                                        Davinci Resolve</p>
+                                </div>
+                                <div class="right">
+                                    <h2 class="skh22">Skills Summary</h2>
+                                    <p><span>Efficient Level Design</span> – skilled in creating readable and engaging game spaces with strong composition and flow. </p>
+                                     <p><span>Technical Knowledge</span> – confident in Unreal Engine 5, lighting setup, performance optimization, collision, and LOD systems.</p>
+                                        <p> <span>Creative Vision</span> – able to bring environments to life with atmosphere, storytelling, and visual consistency. </p>
+                                        <p><span>Proactive & Independent</span> – capable of driving tasks from blockout to polish with minimal supervision. </p>
+                                        <p><span>Collaborative</span> – open to feedback, able to communicate ideas clearly, and support team goals.</p>
+                                </div>
+                            </div>
+                            <p class="lasttext">Building the worlds of tomorrow.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Contact Section for About Page -->
+                <section class="contact-section">
+                    <div class="contact-container">
+                        <div class="contact-content">
+                            <h2>Let's Connect</h2>
+                            <p>For any questions and business inquires please reach out to my email.</p>
+                            <p><a href="mailto:1998lupol1998@gmail.com">1998lupol1998@gmail.com</a></p>
+                        </div>
+                        <div class="social-links">
+                            <a href="https://www.linkedin.com/in/denys-lupol-1323092a9/" target="_blank" class="social-link">
+                                <svg class="social-icon" viewBox="0 0 24 24">
+                                    <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                                </svg>
+                                <span>LinkedIn</span>
+                            </a>
+                            <a href="https://www.artstation.com/denyslupol1" target="_blank" class="social-link">
+                                <svg class="social-icon" viewBox="0 0 24 24">
+                                    <path d="M0 8v8c0 2.6 1.4 4 4 4h16c2.6 0 4-1.4 4-4V8c0-2.6-1.4-4-4-4H4C1.4 4 0 5.4 0 8zm3 0c0-.6.4-1 1-1h16c.6 0 1 .4 1 1v8c0 .6-.4 1-1 1H4c-.6 0-1-.4-1-1V8z"/>
+                                    <path d="M18 10L12 14L6 10v2l6 4l6-4v-2z"/>
+                                </svg>
+                                <span>Artstation</span>
+                            </a>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <script src="./js/script.js"></script>
+    
+</body>
+</html>
